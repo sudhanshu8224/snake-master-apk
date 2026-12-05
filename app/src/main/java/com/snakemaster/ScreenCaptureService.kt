@@ -90,7 +90,8 @@ class ScreenCaptureService : Service() {
     }
 
     private fun beginCapture() {
-        val metrics = DisplayMetrics() val windowManager = getSystemService(WINDOW_SERVICE) as android.view.WindowManager
+        val metrics = DisplayMetrics()  
+        val windowManager = getSystemService(WINDOW_SERVICE) as android.view.WindowManager
 
         @Suppress("DEPRECATION")
         windowManager.defaultDisplay.getRealMetrics(metrics)
